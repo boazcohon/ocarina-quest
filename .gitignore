@@ -1,0 +1,5 @@
+.claude/
+CLAUDE.md
+.playwright-mcp/
+.DS_Store
+*.png
